@@ -19,6 +19,9 @@ public class Skibidi {
         System.out.println("Ingrese su nombre porfavor: ");
         String name = lea.next();
         System.out.println("\nBienvenido "+name+"!");
+        
+        
+        System.out.println("Esto es una modificacion para que lo lea monse");
     }
     
 }
