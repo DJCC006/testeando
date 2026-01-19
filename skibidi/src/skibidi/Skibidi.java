@@ -22,6 +22,7 @@ public class Skibidi {
         
         
         System.out.println("Esto es una modificacion para que lo lea monse");
+        System.out.println("when haces tus momazos en repos de alguien más");
     }
     
 }
