@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package skibidi;
-
+import java.util.Scanner;
 /**
  *
  * @author David
@@ -14,7 +14,11 @@ public class Skibidi {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        Scanner lea = new Scanner(System.in);
+        lea.useDelimiter("\n");
+        System.out.println("Ingrese su nombre porfavor: ");
+        String name = lea.next();
+        System.out.println("\nBienvenido "+name+"!");
     }
     
 }
